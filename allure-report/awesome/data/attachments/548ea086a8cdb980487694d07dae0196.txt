@@ -1,0 +1,14 @@
+[chromium] Registered new user (headless): dummyjmc1p1 customerId: 12989
+Initial Customer Accounts: [ { id: '14787', balance: '515.50' } ]
+New account created with ID: 14898
+Successfully deposited $2000 to account #14898
+Successfully transferred $1000 from account #14898 to account #14787
+Customer Accounts after transfer: [
+  { id: '14787', balance: '1415.50' },
+  { id: '14898', balance: '1100.00' }
+]
+Logged in as dummyjmc1p1
+Customer Accounts (UI verification): [
+  { id: '14787', balance: '1415.50' },
+  { id: '14898', balance: '1100.00' }
+]

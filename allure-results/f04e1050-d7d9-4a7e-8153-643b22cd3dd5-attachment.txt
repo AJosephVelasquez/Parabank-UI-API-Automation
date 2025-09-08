@@ -1,0 +1,18 @@
+[webkit] Registered new user (headless): dummyfx1ibs customerId: 15320
+Initial Customer Accounts: [ { id: '17784', balance: '515.50' } ]
+New account created with ID: 18228
+Successfully deposited $2000 to account #18228
+Successfully transferred $1000 from account #18228 to account #17784
+Customer Accounts after transfer: [
+  { id: '17784', balance: '1415.50' },
+  { id: '18228', balance: '1100.00' }
+]
+Logged in as dummyfx1ibs
+Customer Accounts (UI verification): [
+  { id: '17784', balance: '1415.50' },
+  { id: '18228', balance: '1100.00' }
+]
+Account balances match between API and UI.
+Navigated to Bill Pay page.
+Bill payment completed successfully.
+Post-bill payment balance for account 17784: 1415.5

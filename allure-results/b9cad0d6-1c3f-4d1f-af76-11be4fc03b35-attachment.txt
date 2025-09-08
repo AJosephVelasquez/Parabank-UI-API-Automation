@@ -1,0 +1,22 @@
+[firefox] Registered new user (headless): dummy8m4rbo customerId: 17429
+Initial Customer Accounts: [ { id: '21669', balance: '100.00' } ]
+New account created with ID: 22113
+Successfully deposited $2000 to account #22113
+Successfully transferred $1000 from account #22113 to account #21669
+Customer Accounts after transfer: [
+  { id: '21669', balance: '1100.00' },
+  { id: '22113', balance: '1000.00' }
+]
+Logged in as dummy8m4rbo
+Customer Accounts (UI verification): [
+  { id: '21669', balance: '1100.00' },
+  { id: '22113', balance: '1000.00' }
+]
+✅ Account balances match between API and UI.
+Navigated to Bill Pay page.
+Bill payment completed successfully.
+Post-bill payment balance for account 21669: 0
+Customer Accounts after bill payment: [
+  { id: '21669', balance: '0.00' },
+  { id: '22113', balance: '1000.00' }
+]

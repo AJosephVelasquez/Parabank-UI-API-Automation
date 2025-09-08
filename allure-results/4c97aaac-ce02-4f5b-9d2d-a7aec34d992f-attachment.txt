@@ -1,0 +1,15 @@
+[chromium] Registered new user (headless): dummy5z7p7k customerId: 12878
+Initial Customer Accounts: [ { id: '14454', balance: '515.50' } ]
+New account created with ID: 14565
+Successfully deposited $2000 to account #14565
+Successfully transferred $1000 from account #14565 to account #14454
+Customer Accounts after transfer: [
+  { id: '14454', balance: '1415.50' },
+  { id: '14565', balance: '1100.00' }
+]
+Logged in as dummy5z7p7k
+Customer Accounts (UI verification): [
+  { id: '14454', balance: '1415.50' },
+  { id: '14565', balance: '1100.00' }
+]
+Account balances match between API and UI.

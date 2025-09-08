@@ -1,0 +1,732 @@
+{
+  "config": {
+    "configFile": "D:\\WinonaUIAPITask\\playwright.config.js",
+    "rootDir": "D:/WinonaUIAPITask/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 6
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "D:/WinonaUIAPITask/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "setup",
+        "name": "setup",
+        "testDir": "D:/WinonaUIAPITask/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "/.*\\.setup\\.js/"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/WinonaUIAPITask/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/WinonaUIAPITask/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/WinonaUIAPITask/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "D:/WinonaUIAPITask/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/WinonaUIAPITask/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "D:/WinonaUIAPITask/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/WinonaUIAPITask/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "edge",
+        "name": "edge",
+        "testDir": "D:/WinonaUIAPITask/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/WinonaUIAPITask/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "mobile-chrome",
+        "name": "mobile-chrome",
+        "testDir": "D:/WinonaUIAPITask/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/WinonaUIAPITask/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "mobile-safari",
+        "name": "mobile-safari",
+        "testDir": "D:/WinonaUIAPITask/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 6,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "parabank-flow.spec.js",
+      "file": "parabank-flow.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Parabank API + UI flow",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 4411,
+                  "error": {
+                    "message": "Error: locator.textContent: selector: expected string, got undefined",
+                    "stack": "Error: locator.textContent: selector: expected string, got undefined\n    at D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js:45:8",
+                    "location": {
+                      "file": "D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js",
+                      "column": 8,
+                      "line": 45
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 43 |\u001b[39m       \u001b[90m//a[text()=\"${acc.id}\"]/parent::td/following-sibling::td[1]\u001b[39m\n \u001b[90m 44 |\u001b[39m       ()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       \u001b[33m.\u001b[39mtextContent()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedUI \u001b[33m=\u001b[39m parseFloat(uiBalance\u001b[33m.\u001b[39mreplace(\u001b[35m/[$,]/g\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"\"\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedAPI \u001b[33m=\u001b[39m parseFloat(acc\u001b[33m.\u001b[39mbalance)\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js",
+                        "column": 8,
+                        "line": 45
+                      },
+                      "message": "Error: locator.textContent: selector: expected string, got undefined\n\n\u001b[0m \u001b[90m 43 |\u001b[39m       \u001b[90m//a[text()=\"${acc.id}\"]/parent::td/following-sibling::td[1]\u001b[39m\n \u001b[90m 44 |\u001b[39m       ()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       \u001b[33m.\u001b[39mtextContent()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedUI \u001b[33m=\u001b[39m parseFloat(uiBalance\u001b[33m.\u001b[39mreplace(\u001b[35m/[$,]/g\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"\"\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedAPI \u001b[33m=\u001b[39m parseFloat(acc\u001b[33m.\u001b[39mbalance)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js:45:8\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "Registered new user: dummyyj6636 customerId: \u001b[33m16097\u001b[39m\n"
+                    },
+                    {
+                      "text": "Customer Accounts: [ { id: \u001b[32m'20004'\u001b[39m, balance: \u001b[32m'515.50'\u001b[39m } ]\n"
+                    },
+                    {
+                      "text": "New account created with ID: 20559\n"
+                    },
+                    {
+                      "text": "Successfully deposited $2000 to account #20559\n"
+                    },
+                    {
+                      "text": "Successfully transferred $1000 from account #20559 to account #20004\n"
+                    },
+                    {
+                      "text": "Customer Accounts: [\n  { id: \u001b[32m'20004'\u001b[39m, balance: \u001b[32m'1415.50'\u001b[39m },\n  { id: \u001b[32m'20559'\u001b[39m, balance: \u001b[32m'1100.00'\u001b[39m }\n]\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-08-27T14:24:09.411Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\WinonaUIAPITask\\test-results\\parabank-flow-Parabank-API-UI-flow-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\WinonaUIAPITask\\test-results\\parabank-flow-Parabank-API-UI-flow-chromium\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\WinonaUIAPITask\\test-results\\parabank-flow-Parabank-API-UI-flow-chromium\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js",
+                    "column": 8,
+                    "line": 45
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2f26f5754254e79a227d-2d00dee0815af892d3d9",
+          "file": "parabank-flow.spec.js",
+          "line": 30,
+          "column": 5
+        },
+        {
+          "title": "Parabank API + UI flow",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 5739,
+                  "error": {
+                    "message": "Error: locator.textContent: selector: expected string, got undefined",
+                    "stack": "Error: locator.textContent: selector: expected string, got undefined\n    at D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js:45:8",
+                    "location": {
+                      "file": "D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js",
+                      "column": 8,
+                      "line": 45
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 43 |\u001b[39m       \u001b[90m//a[text()=\"${acc.id}\"]/parent::td/following-sibling::td[1]\u001b[39m\n \u001b[90m 44 |\u001b[39m       ()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       \u001b[33m.\u001b[39mtextContent()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedUI \u001b[33m=\u001b[39m parseFloat(uiBalance\u001b[33m.\u001b[39mreplace(\u001b[35m/[$,]/g\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"\"\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedAPI \u001b[33m=\u001b[39m parseFloat(acc\u001b[33m.\u001b[39mbalance)\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js",
+                        "column": 8,
+                        "line": 45
+                      },
+                      "message": "Error: locator.textContent: selector: expected string, got undefined\n\n\u001b[0m \u001b[90m 43 |\u001b[39m       \u001b[90m//a[text()=\"${acc.id}\"]/parent::td/following-sibling::td[1]\u001b[39m\n \u001b[90m 44 |\u001b[39m       ()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       \u001b[33m.\u001b[39mtextContent()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedUI \u001b[33m=\u001b[39m parseFloat(uiBalance\u001b[33m.\u001b[39mreplace(\u001b[35m/[$,]/g\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"\"\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedAPI \u001b[33m=\u001b[39m parseFloat(acc\u001b[33m.\u001b[39mbalance)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js:45:8\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "Registered new user: dummysk8qen customerId: \u001b[33m15986\u001b[39m\n"
+                    },
+                    {
+                      "text": "Customer Accounts: [ { id: \u001b[32m'19893'\u001b[39m, balance: \u001b[32m'515.50'\u001b[39m } ]\n"
+                    },
+                    {
+                      "text": "New account created with ID: 20337\n"
+                    },
+                    {
+                      "text": "Successfully deposited $2000 to account #20337\n"
+                    },
+                    {
+                      "text": "Successfully transferred $1000 from account #20337 to account #19893\n"
+                    },
+                    {
+                      "text": "Customer Accounts: [\n  { id: \u001b[32m'19893'\u001b[39m, balance: \u001b[32m'1415.50'\u001b[39m },\n  { id: \u001b[32m'20337'\u001b[39m, balance: \u001b[32m'1100.00'\u001b[39m }\n]\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-08-27T14:24:09.402Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\WinonaUIAPITask\\test-results\\parabank-flow-Parabank-API-UI-flow-firefox\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\WinonaUIAPITask\\test-results\\parabank-flow-Parabank-API-UI-flow-firefox\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\WinonaUIAPITask\\test-results\\parabank-flow-Parabank-API-UI-flow-firefox\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js",
+                    "column": 8,
+                    "line": 45
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2f26f5754254e79a227d-5284b5759852cc52e7de",
+          "file": "parabank-flow.spec.js",
+          "line": 30,
+          "column": 5
+        },
+        {
+          "title": "Parabank API + UI flow",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "failed",
+                  "duration": 6067,
+                  "error": {
+                    "message": "Error: locator.textContent: selector: expected string, got undefined",
+                    "stack": "Error: locator.textContent: selector: expected string, got undefined\n    at D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js:45:8",
+                    "location": {
+                      "file": "D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js",
+                      "column": 8,
+                      "line": 45
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 43 |\u001b[39m       \u001b[90m//a[text()=\"${acc.id}\"]/parent::td/following-sibling::td[1]\u001b[39m\n \u001b[90m 44 |\u001b[39m       ()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       \u001b[33m.\u001b[39mtextContent()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedUI \u001b[33m=\u001b[39m parseFloat(uiBalance\u001b[33m.\u001b[39mreplace(\u001b[35m/[$,]/g\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"\"\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedAPI \u001b[33m=\u001b[39m parseFloat(acc\u001b[33m.\u001b[39mbalance)\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js",
+                        "column": 8,
+                        "line": 45
+                      },
+                      "message": "Error: locator.textContent: selector: expected string, got undefined\n\n\u001b[0m \u001b[90m 43 |\u001b[39m       \u001b[90m//a[text()=\"${acc.id}\"]/parent::td/following-sibling::td[1]\u001b[39m\n \u001b[90m 44 |\u001b[39m       ()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       \u001b[33m.\u001b[39mtextContent()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedUI \u001b[33m=\u001b[39m parseFloat(uiBalance\u001b[33m.\u001b[39mreplace(\u001b[35m/[$,]/g\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"\"\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedAPI \u001b[33m=\u001b[39m parseFloat(acc\u001b[33m.\u001b[39mbalance)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js:45:8\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "Registered new user: dummyo4omq2 customerId: \u001b[33m15875\u001b[39m\n"
+                    },
+                    {
+                      "text": "Customer Accounts: [ { id: \u001b[32m'19782'\u001b[39m, balance: \u001b[32m'515.50'\u001b[39m } ]\n"
+                    },
+                    {
+                      "text": "New account created with ID: 20448\n"
+                    },
+                    {
+                      "text": "Successfully deposited $2000 to account #20448\n"
+                    },
+                    {
+                      "text": "Successfully transferred $1000 from account #20448 to account #19782\n"
+                    },
+                    {
+                      "text": "Customer Accounts: [\n  { id: \u001b[32m'19782'\u001b[39m, balance: \u001b[32m'1415.50'\u001b[39m },\n  { id: \u001b[32m'20448'\u001b[39m, balance: \u001b[32m'1100.00'\u001b[39m }\n]\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-08-27T14:24:09.460Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\WinonaUIAPITask\\test-results\\parabank-flow-Parabank-API-UI-flow-webkit\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\WinonaUIAPITask\\test-results\\parabank-flow-Parabank-API-UI-flow-webkit\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\WinonaUIAPITask\\test-results\\parabank-flow-Parabank-API-UI-flow-webkit\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js",
+                    "column": 8,
+                    "line": 45
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2f26f5754254e79a227d-6551fed8303c4213dd2c",
+          "file": "parabank-flow.spec.js",
+          "line": 30,
+          "column": 5
+        },
+        {
+          "title": "Parabank API + UI flow",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "edge",
+              "projectName": "edge",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "failed",
+                  "duration": 5424,
+                  "error": {
+                    "message": "Error: locator.textContent: selector: expected string, got undefined",
+                    "stack": "Error: locator.textContent: selector: expected string, got undefined\n    at D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js:45:8",
+                    "location": {
+                      "file": "D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js",
+                      "column": 8,
+                      "line": 45
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 43 |\u001b[39m       \u001b[90m//a[text()=\"${acc.id}\"]/parent::td/following-sibling::td[1]\u001b[39m\n \u001b[90m 44 |\u001b[39m       ()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       \u001b[33m.\u001b[39mtextContent()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedUI \u001b[33m=\u001b[39m parseFloat(uiBalance\u001b[33m.\u001b[39mreplace(\u001b[35m/[$,]/g\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"\"\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedAPI \u001b[33m=\u001b[39m parseFloat(acc\u001b[33m.\u001b[39mbalance)\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js",
+                        "column": 8,
+                        "line": 45
+                      },
+                      "message": "Error: locator.textContent: selector: expected string, got undefined\n\n\u001b[0m \u001b[90m 43 |\u001b[39m       \u001b[90m//a[text()=\"${acc.id}\"]/parent::td/following-sibling::td[1]\u001b[39m\n \u001b[90m 44 |\u001b[39m       ()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       \u001b[33m.\u001b[39mtextContent()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedUI \u001b[33m=\u001b[39m parseFloat(uiBalance\u001b[33m.\u001b[39mreplace(\u001b[35m/[$,]/g\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"\"\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedAPI \u001b[33m=\u001b[39m parseFloat(acc\u001b[33m.\u001b[39mbalance)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js:45:8\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "Registered new user: dummyr5usep customerId: \u001b[33m15653\u001b[39m\n"
+                    },
+                    {
+                      "text": "Customer Accounts: [ { id: \u001b[32m'19560'\u001b[39m, balance: \u001b[32m'515.50'\u001b[39m } ]\n"
+                    },
+                    {
+                      "text": "New account created with ID: 20226\n"
+                    },
+                    {
+                      "text": "Successfully deposited $2000 to account #20226\n"
+                    },
+                    {
+                      "text": "Successfully transferred $1000 from account #20226 to account #19560\n"
+                    },
+                    {
+                      "text": "Customer Accounts: [\n  { id: \u001b[32m'19560'\u001b[39m, balance: \u001b[32m'1415.50'\u001b[39m },\n  { id: \u001b[32m'20226'\u001b[39m, balance: \u001b[32m'1100.00'\u001b[39m }\n]\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-08-27T14:24:09.404Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\WinonaUIAPITask\\test-results\\parabank-flow-Parabank-API-UI-flow-edge\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\WinonaUIAPITask\\test-results\\parabank-flow-Parabank-API-UI-flow-edge\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\WinonaUIAPITask\\test-results\\parabank-flow-Parabank-API-UI-flow-edge\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js",
+                    "column": 8,
+                    "line": 45
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2f26f5754254e79a227d-23d7f5f322827d49168d",
+          "file": "parabank-flow.spec.js",
+          "line": 30,
+          "column": 5
+        },
+        {
+          "title": "Parabank API + UI flow",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile-chrome",
+              "projectName": "mobile-chrome",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 4,
+                  "status": "failed",
+                  "duration": 4990,
+                  "error": {
+                    "message": "Error: locator.textContent: selector: expected string, got undefined",
+                    "stack": "Error: locator.textContent: selector: expected string, got undefined\n    at D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js:45:8",
+                    "location": {
+                      "file": "D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js",
+                      "column": 8,
+                      "line": 45
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 43 |\u001b[39m       \u001b[90m//a[text()=\"${acc.id}\"]/parent::td/following-sibling::td[1]\u001b[39m\n \u001b[90m 44 |\u001b[39m       ()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       \u001b[33m.\u001b[39mtextContent()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedUI \u001b[33m=\u001b[39m parseFloat(uiBalance\u001b[33m.\u001b[39mreplace(\u001b[35m/[$,]/g\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"\"\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedAPI \u001b[33m=\u001b[39m parseFloat(acc\u001b[33m.\u001b[39mbalance)\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js",
+                        "column": 8,
+                        "line": 45
+                      },
+                      "message": "Error: locator.textContent: selector: expected string, got undefined\n\n\u001b[0m \u001b[90m 43 |\u001b[39m       \u001b[90m//a[text()=\"${acc.id}\"]/parent::td/following-sibling::td[1]\u001b[39m\n \u001b[90m 44 |\u001b[39m       ()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       \u001b[33m.\u001b[39mtextContent()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedUI \u001b[33m=\u001b[39m parseFloat(uiBalance\u001b[33m.\u001b[39mreplace(\u001b[35m/[$,]/g\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"\"\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedAPI \u001b[33m=\u001b[39m parseFloat(acc\u001b[33m.\u001b[39mbalance)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js:45:8\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "Registered new user: dummyl7ndft customerId: \u001b[33m16208\u001b[39m\n"
+                    },
+                    {
+                      "text": "Customer Accounts: [ { id: \u001b[32m'20115'\u001b[39m, balance: \u001b[32m'515.50'\u001b[39m } ]\n"
+                    },
+                    {
+                      "text": "New account created with ID: 20670\n"
+                    },
+                    {
+                      "text": "Successfully deposited $2000 to account #20670\n"
+                    },
+                    {
+                      "text": "Successfully transferred $1000 from account #20670 to account #20115\n"
+                    },
+                    {
+                      "text": "Customer Accounts: [\n  { id: \u001b[32m'20115'\u001b[39m, balance: \u001b[32m'1415.50'\u001b[39m },\n  { id: \u001b[32m'20670'\u001b[39m, balance: \u001b[32m'1100.00'\u001b[39m }\n]\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-08-27T14:24:09.427Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\WinonaUIAPITask\\test-results\\parabank-flow-Parabank-API-UI-flow-mobile-chrome\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\WinonaUIAPITask\\test-results\\parabank-flow-Parabank-API-UI-flow-mobile-chrome\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\WinonaUIAPITask\\test-results\\parabank-flow-Parabank-API-UI-flow-mobile-chrome\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js",
+                    "column": 8,
+                    "line": 45
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2f26f5754254e79a227d-1444119d1c330b1a769e",
+          "file": "parabank-flow.spec.js",
+          "line": 30,
+          "column": 5
+        },
+        {
+          "title": "Parabank API + UI flow",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile-safari",
+              "projectName": "mobile-safari",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 5,
+                  "status": "failed",
+                  "duration": 4666,
+                  "error": {
+                    "message": "Error: locator.textContent: selector: expected string, got undefined",
+                    "stack": "Error: locator.textContent: selector: expected string, got undefined\n    at D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js:45:8",
+                    "location": {
+                      "file": "D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js",
+                      "column": 8,
+                      "line": 45
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 43 |\u001b[39m       \u001b[90m//a[text()=\"${acc.id}\"]/parent::td/following-sibling::td[1]\u001b[39m\n \u001b[90m 44 |\u001b[39m       ()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       \u001b[33m.\u001b[39mtextContent()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedUI \u001b[33m=\u001b[39m parseFloat(uiBalance\u001b[33m.\u001b[39mreplace(\u001b[35m/[$,]/g\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"\"\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedAPI \u001b[33m=\u001b[39m parseFloat(acc\u001b[33m.\u001b[39mbalance)\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js",
+                        "column": 8,
+                        "line": 45
+                      },
+                      "message": "Error: locator.textContent: selector: expected string, got undefined\n\n\u001b[0m \u001b[90m 43 |\u001b[39m       \u001b[90m//a[text()=\"${acc.id}\"]/parent::td/following-sibling::td[1]\u001b[39m\n \u001b[90m 44 |\u001b[39m       ()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 45 |\u001b[39m       \u001b[33m.\u001b[39mtextContent()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 46 |\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedUI \u001b[33m=\u001b[39m parseFloat(uiBalance\u001b[33m.\u001b[39mreplace(\u001b[35m/[$,]/g\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"\"\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m     \u001b[36mconst\u001b[39m normalizedAPI \u001b[33m=\u001b[39m parseFloat(acc\u001b[33m.\u001b[39mbalance)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js:45:8\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "Registered new user: dummyumn5yj customerId: \u001b[33m15764\u001b[39m\n"
+                    },
+                    {
+                      "text": "Customer Accounts: [ { id: \u001b[32m'19671'\u001b[39m, balance: \u001b[32m'515.50'\u001b[39m } ]\n"
+                    },
+                    {
+                      "text": "New account created with ID: 20781\n"
+                    },
+                    {
+                      "text": "Successfully deposited $2000 to account #20781\n"
+                    },
+                    {
+                      "text": "Successfully transferred $1000 from account #20781 to account #19671\n"
+                    },
+                    {
+                      "text": "Customer Accounts: [\n  { id: \u001b[32m'19671'\u001b[39m, balance: \u001b[32m'1415.50'\u001b[39m },\n  { id: \u001b[32m'20781'\u001b[39m, balance: \u001b[32m'1100.00'\u001b[39m }\n]\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-08-27T14:24:09.436Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\WinonaUIAPITask\\test-results\\parabank-flow-Parabank-API-UI-flow-mobile-safari\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "D:\\WinonaUIAPITask\\test-results\\parabank-flow-Parabank-API-UI-flow-mobile-safari\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\WinonaUIAPITask\\test-results\\parabank-flow-Parabank-API-UI-flow-mobile-safari\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\WinonaUIAPITask\\tests\\parabank-flow.spec.js",
+                    "column": 8,
+                    "line": 45
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2f26f5754254e79a227d-fe192e390689161d309b",
+          "file": "parabank-flow.spec.js",
+          "line": 30,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-08-27T14:24:07.875Z",
+    "duration": 25353.981,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 6,
+    "flaky": 0
+  }
+}

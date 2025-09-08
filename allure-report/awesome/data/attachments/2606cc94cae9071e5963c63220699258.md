@@ -1,0 +1,123 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - link:
+        - /url: admin.htm
+        - img [ref=e4] [cursor=pointer]
+      - link "ParaBank":
+        - /url: index.htm
+        - img "ParaBank" [ref=e5] [cursor=pointer]
+      - paragraph [ref=e6]: Experience the difference
+    - generic [ref=e7]:
+      - list [ref=e8]:
+        - listitem [ref=e9]: Solutions
+        - listitem [ref=e10]:
+          - link "About Us" [ref=e11] [cursor=pointer]:
+            - /url: about.htm
+        - listitem [ref=e12]:
+          - link "Services" [ref=e13] [cursor=pointer]:
+            - /url: services.htm
+        - listitem [ref=e14]:
+          - link "Products" [ref=e15] [cursor=pointer]:
+            - /url: http://www.parasoft.com/jsp/products.jsp
+        - listitem [ref=e16]:
+          - link "Locations" [ref=e17] [cursor=pointer]:
+            - /url: http://www.parasoft.com/jsp/pr/contacts.jsp
+        - listitem [ref=e18]:
+          - link "Admin Page" [ref=e19] [cursor=pointer]:
+            - /url: admin.htm
+      - list [ref=e20]:
+        - listitem [ref=e21]:
+          - link "home" [ref=e22] [cursor=pointer]:
+            - /url: index.htm
+        - listitem [ref=e23]:
+          - link "about" [ref=e24] [cursor=pointer]:
+            - /url: about.htm
+        - listitem [ref=e25]:
+          - link "contact" [ref=e26] [cursor=pointer]:
+            - /url: contact.htm
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - paragraph [ref=e29]:
+          - generic [ref=e30]: Welcome
+          - text: Mang Juan
+        - heading "Account Services" [level=2] [ref=e31]
+        - list [ref=e32]:
+          - listitem [ref=e33]:
+            - link "Open New Account" [ref=e34] [cursor=pointer]:
+              - /url: openaccount.htm
+          - listitem [ref=e35]:
+            - link "Accounts Overview" [ref=e36] [cursor=pointer]:
+              - /url: overview.htm
+          - listitem [ref=e37]:
+            - link "Transfer Funds" [ref=e38] [cursor=pointer]:
+              - /url: transfer.htm
+          - listitem [ref=e39]:
+            - link "Bill Pay" [ref=e40] [cursor=pointer]:
+              - /url: billpay.htm
+          - listitem [ref=e41]:
+            - link "Find Transactions" [ref=e42] [cursor=pointer]:
+              - /url: findtrans.htm
+          - listitem [ref=e43]:
+            - link "Update Contact Info" [ref=e44] [cursor=pointer]:
+              - /url: updateprofile.htm
+          - listitem [ref=e45]:
+            - link "Request Loan" [ref=e46] [cursor=pointer]:
+              - /url: requestloan.htm
+          - listitem [ref=e47]:
+            - link "Log Out" [ref=e48] [cursor=pointer]:
+              - /url: logout.htm
+      - generic [ref=e51]:
+        - heading "Bill Payment Complete" [level=1] [ref=e52]
+        - paragraph [ref=e53]:
+          - text: Bill Payment to
+          - generic [ref=e54]: John Wick
+          - text: in the amount of
+          - generic [ref=e55]: $1415.50
+          - text: from account
+          - generic [ref=e56]: "17118"
+          - text: was successful.
+        - paragraph [ref=e57]: See Account Activity for more details.
+  - generic [ref=e59]:
+    - list [ref=e60]:
+      - listitem [ref=e61]:
+        - link "Home" [ref=e62] [cursor=pointer]:
+          - /url: index.htm
+        - text: "|"
+      - listitem [ref=e63]:
+        - link "About Us" [ref=e64] [cursor=pointer]:
+          - /url: about.htm
+        - text: "|"
+      - listitem [ref=e65]:
+        - link "Services" [ref=e66] [cursor=pointer]:
+          - /url: services.htm
+        - text: "|"
+      - listitem [ref=e67]:
+        - link "Products" [ref=e68] [cursor=pointer]:
+          - /url: http://www.parasoft.com/jsp/products.jsp
+        - text: "|"
+      - listitem [ref=e69]:
+        - link "Locations" [ref=e70] [cursor=pointer]:
+          - /url: http://www.parasoft.com/jsp/pr/contacts.jsp
+        - text: "|"
+      - listitem [ref=e71]:
+        - link "Forum" [ref=e72] [cursor=pointer]:
+          - /url: http://forums.parasoft.com/
+        - text: "|"
+      - listitem [ref=e73]:
+        - link "Site Map" [ref=e74] [cursor=pointer]:
+          - /url: sitemap.htm
+        - text: "|"
+      - listitem [ref=e75]:
+        - link "Contact Us" [ref=e76] [cursor=pointer]:
+          - /url: contact.htm
+    - paragraph [ref=e77]: © Parasoft. All rights reserved.
+    - list [ref=e78]:
+      - listitem [ref=e79]: "Visit us at:"
+      - listitem [ref=e80]:
+        - link "www.parasoft.com" [ref=e81] [cursor=pointer]:
+          - /url: http://www.parasoft.com/
+```

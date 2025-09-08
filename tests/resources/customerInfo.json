@@ -1,0 +1,15 @@
+{
+  "customer": {
+    "accountType": "0",
+    "depositedAmount": 2000,
+    "amountToTransfer": 1000,
+    "billPay": {
+      "name": "John Wick",
+      "address": "123 Main Street",
+      "city": "Manila",
+      "state": "Metro Manila",
+      "zipCode": "1000",
+      "phone": "09171234567"
+    }
+  }
+}

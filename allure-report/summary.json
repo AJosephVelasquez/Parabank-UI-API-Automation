@@ -1,0 +1,1 @@
+{"name":"allure-report","stats":{"total":1,"new":1,"passed":1},"status":"passed","duration":11415,"createdAt":1756313553858,"plugin":"Awesome","newTests":[{"id":"c640e58f44d38423e0d4eadc3b97de34","name":"Parabank API + UI flow","status":"passed","duration":11415}],"flakyTests":[],"retryTests":[]}

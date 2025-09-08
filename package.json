@@ -1,0 +1,28 @@
+{
+  "name": "playwright-automation",
+  "version": "1.0.0",
+  "description": "Playwright automation framework with TypeScript and Allure reporting",
+  "main": "index.js",
+  "scripts": {
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:webkit": "npx playwright test --project=webkit",
+    "test:all": "npx playwright test --project=chromium --project=firefox --project=webkit",
+    "report:generate": "npx allure generate ./allure-results -o ./allure-report --report-name allure-report",
+    "report:open": "npx allure open ./allure-report",
+    "report": "npm run report:generate && npm run report:open",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [],
+  "author": "Alain Velasquez",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.51.0",
+    "@types/node": "^24.3.0",
+    "@types/xmldom": "^0.1.34",
+    "allure-playwright": "^3.3.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2",
+    "xmldom": "^0.6.0"
+  }
+}
